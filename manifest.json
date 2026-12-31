@@ -1,0 +1,16 @@
+{
+       "name": "PhotoPro - Photo Enhancer",
+       "short_name": "PhotoPro",
+       "start_url": "./index.html",
+       "display": "standalone",
+       "background_color": "#060914",
+       "theme_color": "#060914",
+       "description": "Spatial Photo Quality & Resolution Enhancer",
+       "icons": [
+         {
+           "src": "icon-512.png",
+           "sizes": "512x512",
+           "type": "image/png"
+         }
+       ]
+     }
